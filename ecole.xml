@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<ecole
+    xmlns:etu="http://example.com/etudiants"
+    xmlns:ens="http://example.com/enseignants">
+
+    <etu:etudiant>
+        <etu:nom>Ali</etu:nom>
+        <etu:prenom>Mahmoud</etu:prenom>
+    </etu:etudiant>
+
+    <ens:enseignant>
+        <ens:nom>Karim</ens:nom>
+        <ens:prenom>Ben Salah</ens:prenom>
+    </ens:enseignant>
+
+</ecole>

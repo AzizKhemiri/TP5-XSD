@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+
+<class xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="file:///Users/macbook/Desktop/Box%20Cours%20ISITCOM/1DNI%2025-26/XML/TP/TP5/class.xsd" >
+
+    <etudiant>
+        <nom>Dupont</nom>
+        <prenom>Jean</prenom>
+        <age>20</age>
+        <email>etd@gmail.com</email>
+    </etudiant>
+    
+</class>
